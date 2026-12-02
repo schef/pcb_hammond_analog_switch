@@ -1,0 +1,55 @@
+{
+  "status": "EXPORTED; release review incomplete",
+  "native_drill_sha256": "874eab7fb652c57364d8b376990ace390b6b4ac2eef037924b1a32a06507a198",
+  "drill_geometry_preserved": true,
+  "total_drill_hits": 190,
+  "plated_hits": 186,
+  "nonplated_hits": 4,
+  "files": [
+    {
+      "name": "hammond_m3_R1-NPTH.drl",
+      "bytes": 261,
+      "sha256": "665dc58f5ac6b0feffc00c3b9f7ba2d6f3b74fa5b969426090e8e2d9cb3b485f"
+    },
+    {
+      "name": "hammond_m3_R1-PTH.drl",
+      "bytes": 2716,
+      "sha256": "24959e97cc6748f93a470d7f187b7cf92aef1a1841a3d24b06119d5d71be2511"
+    },
+    {
+      "name": "hammond_tonewheel_generator_extension_board-B_Cu.gbl",
+      "bytes": 24112,
+      "sha256": "509219bb8ede5fd0eafc430ad4fd5ca92c8dd598f2904ab09fa5b74b36d0ace6"
+    },
+    {
+      "name": "hammond_tonewheel_generator_extension_board-B_Mask.gbs",
+      "bytes": 6487,
+      "sha256": "221e424b07b61c9c138322504795a3f4e75f1d1f1b081f6238f16a883e87dd53"
+    },
+    {
+      "name": "hammond_tonewheel_generator_extension_board-B_Silkscreen.gbo",
+      "bytes": 489,
+      "sha256": "30f5869b9f8bc1ec5c43840a9ac705a691d08c393be17e4ac41805a9f0cbe1f2"
+    },
+    {
+      "name": "hammond_tonewheel_generator_extension_board-Edge_Cuts.gm1",
+      "bytes": 642,
+      "sha256": "9d2160baa1b2c429fde8ef2bc664970d6ba15fb04115b6aeae89e03fd9f44186"
+    },
+    {
+      "name": "hammond_tonewheel_generator_extension_board-F_Cu.gtl",
+      "bytes": 24604,
+      "sha256": "e5c49374783dcdf39115566e9365e12143012bc31f6e1d01443d270919f8e1aa"
+    },
+    {
+      "name": "hammond_tonewheel_generator_extension_board-F_Mask.gts",
+      "bytes": 6487,
+      "sha256": "f48be6f74769cd19a7d856ba395472d531ea7d59cb585da84215e8638e3b6e40"
+    },
+    {
+      "name": "hammond_tonewheel_generator_extension_board-F_Silkscreen.gto",
+      "bytes": 317420,
+      "sha256": "cca88b5af1247eba13b553b5481bb2a4331c7eb2256a803dfd963aee052b4f3c"
+    }
+  ]
+}

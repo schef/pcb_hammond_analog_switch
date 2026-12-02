@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/tera/projects/kicad/boki/hammond_tonewheel_generator_extension_board/hammond_tonewheel_generator_extension_board.kicad_sch")
-		(date "2026-12-02T13:14:26")
+		(date "2026-12-02T17:48:21")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")

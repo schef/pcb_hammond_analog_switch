@@ -1,0 +1,16 @@
+M48
+; Derived losslessly from KiCad MCP native export; see checks/package_export.py
+; FORMAT={-:-/ absolute / metric / decimal}
+; #@! TF.FileFunction,NonPlated,1,2,NPTH
+FMAT,2
+METRIC
+T5C3.200
+%
+G90
+G05
+T5
+X55.0Y-55.0
+X55.0Y-135.0
+X125.0Y-55.0
+X125.0Y-135.0
+M30
