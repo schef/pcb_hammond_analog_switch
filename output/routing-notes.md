@@ -1,5 +1,24 @@
 # PCB routing notes
 
+## Compact PCB revision E, 2026-12-02
+
+- Placement reduced to 80 x 90 mm (7,200 mm²), a 50% reduction from
+  120 x 120 mm (14,400 mm²).
+- Same revision D circuit, all 51 electrical components retained, all THT.
+- Four 3.2 mm M3 holes retained at 5 mm margins; hole-centre spacing
+  is now 70 x 80 mm. Confirm enclosure compatibility with this new spacing.
+- Old routing was removed through MCP before moving components; schematic
+  connectivity is unchanged. Revision E is fully rerouted: 341 segments,
+  8 through vias, zero geometric DRC violations and zero unconnected items.
+- Independent saved-board verification confirms all 164 electrical pads
+  match the revision D schematic. The existing NT1 exclude-from-BOM
+  schematic-parity warning remains; no connectivity mismatch was found.
+- Current preview: `pcb-compact.png`. Verification: `pcb-compact-verification.json`
+  and `drc-compact-independent.json`. Previous larger-board exports below
+  are historical and must not be used as the current layout.
+
+## Previous larger-board evidence (historical)
+
 ## Revision D routed draft verification, 2026-12-02
 
 - 398 track segments, 13 through vias, 55 footprints including four mounting holes.
@@ -14,7 +33,7 @@
 
 ## Implementation
 
-- Two-layer, through-hole assembly; initial outline 120 x 120 mm.
+- Two-layer, through-hole assembly; current outline 80 x 90 mm.
 - Four M3 mounting holes, 3.2 mm diameter, 5 mm from each board edge.
 - J3 input: MOSI, SCK, LATCH, GND. J5 output: DATA_OUT, SCK, LATCH, GND.
 - DATA_OUT comes exclusively from U3 pin 9 (QH'), not parallel output pin 7.

@@ -1,0 +1,39 @@
+{
+  "pcb_revision": "E",
+  "circuit_revision": "D",
+  "geometric_drc_violations": 0,
+  "unconnected_items": 0,
+  "pad_to_net_match": true,
+  "electrical_pads": 164,
+  "copper_layers": 2,
+  "all_component_pads_THT": true,
+  "footprints": 55,
+  "tracks": 341,
+  "vias": 8,
+  "outline_bbox_mm": [
+    80.05,
+    90.05
+  ],
+  "nominal_outline_mm": [
+    80,
+    90
+  ],
+  "area_reduction_percent": 50,
+  "schematic_parity": [
+    {
+      "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+      "items": [
+        {
+          "description": "Footprint NT1",
+          "pos": {
+            "x": 116.0,
+            "y": 122.0
+          },
+          "uuid": "ad27d8c3-6c97-47cb-bbf4-62de91afcc13"
+        }
+      ],
+      "severity": "warning",
+      "type": "footprint_symbol_mismatch"
+    }
+  ]
+}
