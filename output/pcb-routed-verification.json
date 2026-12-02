@@ -1,0 +1,50 @@
+{
+  "pad_to_net_match": "PASS",
+  "matched_electrical_pads": 198,
+  "copper_layers": 2,
+  "all_component_pads_through_hole": true,
+  "mounting_holes": [
+    {
+      "ref": "H4",
+      "xy_mm": [
+        165.0,
+        165.0
+      ],
+      "drill_mm": [
+        3.2
+      ]
+    },
+    {
+      "ref": "H1",
+      "xy_mm": [
+        55.0,
+        55.0
+      ],
+      "drill_mm": [
+        3.2
+      ]
+    },
+    {
+      "ref": "H2",
+      "xy_mm": [
+        165.0,
+        55.0
+      ],
+      "drill_mm": [
+        3.2
+      ]
+    },
+    {
+      "ref": "H3",
+      "xy_mm": [
+        55.0,
+        165.0
+      ],
+      "drill_mm": [
+        3.2
+      ]
+    }
+  ],
+  "tracks": 642,
+  "vias": 21
+}

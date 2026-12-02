@@ -1,0 +1,8 @@
+# Local KiCad editor state and locks
+*.kicad_prl
+*.lck
+
+# Automatic backups and MCP temporary state
+*-backups/
+*.bak
+.kicad-mcp/

@@ -1,0 +1,14 @@
+{
+  "revision": "B",
+  "result": "PASS",
+  "net_count": 60,
+  "checks": [
+    "Exact pin membership for all nets",
+    "16 bias resistors 220k",
+    "8 control resistors 2.2k",
+    "8 control capacitors 1n",
+    "OE connected to ground only via R26 0R",
+    "LM358 feedback and spare amplifier termination",
+    "Analog and digital ground separated by NT1"
+  ]
+}
