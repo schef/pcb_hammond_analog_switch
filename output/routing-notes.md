@@ -1,5 +1,74 @@
 # PCB routing notes
 
+## Silkscreen logo added, 2026-12-02
+
+- User-supplied zvanstefan & boki logo placed in the marked lower-left region.
+- F.SilkS only; top-left (52, 119) mm; size 26 x 7.82 mm, original aspect ratio.
+- Source image preserved in `assets/zvanstefan-boki-original.jpg`; prepared
+  black/white artwork in `assets/zvanstefan-boki-silkscreen.png`.
+- Imported through MCP as 1,293 filled raster-row rectangles at 512 x 154 pixels.
+- DRC: zero geometric violations and zero unconnected items. Exact comparison
+  confirms no changes to copper, vias, footprints, nets or board setup.
+- Current previews: `pcb-logo.png` and `pcb-logo-detail.png`.
+
+## CURRENT: full reroute with constant widths, 2026-12-02
+
+- Supersedes ALL previous width trials below. The entire board was rerouted
+  while preserving component positions, outline, schematic connectivity and NT1.
+- Every signal segment (audio, bias, SPI, controls) is exactly 0.30 mm.
+  Every +5V, GND and GNDA segment is exactly 0.80 mm. ZERO neckdowns.
+- 351 signal segments + 110 power/ground segments = 461 total; 22 through vias.
+  Signal vias use 0.60/0.30 mm diameter/drill; power vias use 0.80/0.40 mm.
+- Added custom KiCad .kicad_dru rules enforcing both minimum AND maximum
+  widths for each category, so a future narrowing is a DRC error.
+- Native saved-board DRC with these rules: zero geometric violations,
+  zero unconnected items. All 164 schematic pin-to-net assignments match.
+  The existing NT1 BOM-exclusion metadata warning remains.
+- Current preview: `pcb-constant-width.png`; validation:
+  `constant-width-verification.json`, `drc-constant-width-independent.json`.
+- Routing was planned read-only, then applied through MCP only. No user
+  project files were written by the planning scripts.
+- This verifies geometry/connectivity/width consistency, not fabrication
+  qualification or measured analog/SPI performance.
+
+## Historical balanced-width trial, 2026-12-02
+
+- Replaces the maximum-width trial below. Signal target (audio, bias, SPI,
+  switch control): 0.30 mm. +5V/GND/GNDA target: 0.80 mm.
+- Signals: 203 segments at 0.30 mm, 7 at 0.25 mm, 30 at 0.20 mm.
+- Power/ground: 46 segments at 0.80 mm; remaining sections use local
+  clearance-limited neckdowns from 0.20 to 0.75 mm. These exceptions are
+  explicit; the rails are not uniformly 0.80 mm along their entire paths.
+- 0.20 mm inter-net clearance and mounting keepouts retained. Component
+  positions, nets, eight vias, board outline and star-ground join unchanged.
+- Independent saved-board DRC: zero geometric violations and zero unconnected
+  items. All 164 schematic pin-to-net assignments match. NT1's existing BOM
+  attribute parity warning remains. Exact load/thermal/fabrication qualification
+  remains outside this geometry-only verification.
+- Widths are explicit segment overrides; the Default netclass was not changed.
+- Current preview: `pcb-balanced.png`; reports: `balanced-width-verification.json`
+  and `drc-balanced-independent.json`. Earlier width trials are historical.
+
+## Wider-track trial, 2026-12-02
+
+- Baseline compact layout committed as `e6c44a9` before changing widths.
+- Widened 279 of 341 track segments, in 0.05 mm increments up to 1.00 mm.
+  147 segments are now 1.00 mm; 62 constrained segments remain 0.20 mm.
+- These are per-segment width overrides; the Default netclass stays 0.20 mm.
+  Track paths, layers, nets, pads, component positions and all eight vias
+  are preserved (API coordinate round-trip tolerance 0.00001 mm).
+- Maintained 0.20 mm inter-net clearance, copper-edge spacing and mounting
+  keepouts. First trial was rolled back after a keepout violation; the
+  accepted second trial includes footprint-embedded keepout polygons.
+- Independent native DRC: zero geometric violations, zero unconnected items.
+  All 164 schematic pin-to-net assignments match. The existing NT1 BOM
+  attribute parity warning remains.
+- Current preview: `pcb-wide.png`; width counts: `track-width-verification.json`;
+  independent DRC: `drc-wide-independent.json`. Previous compact preview
+  shows the narrower baseline, not the current board.
+- Width optimization is a geometric trial, not current-capacity or fabrication
+  sign-off. Wider tracks do not replace analog-performance validation.
+
 ## Compact PCB revision E, 2026-12-02
 
 - Placement reduced to 80 x 90 mm (7,200 mm²), a 50% reduction from

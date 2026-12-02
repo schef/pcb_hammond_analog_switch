@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "signal_width_mm": 0.3,
+  "power_ground_width_mm": 0.8,
+  "neckdowns": 0,
+  "geometric_drc_violations": 0,
+  "unconnected_items": 0,
+  "matching_electrical_pads": 164,
+  "width_histogram": {
+    "0.8": 110,
+    "0.3": 351
+  },
+  "net_widths_mm": {
+    "+5V": 0.8,
+    "/DATA_OUT": 0.3,
+    "/IN1": 0.3,
+    "/IN2": 0.3,
+    "/IN3": 0.3,
+    "/IN4": 0.3,
+    "/IN5": 0.3,
+    "/IN6": 0.3,
+    "/IN7": 0.3,
+    "/IN8": 0.3,
+    "/LATCH": 0.3,
+    "/MOSI": 0.3,
+    "/OUT1": 0.3,
+    "/OUT2": 0.3,
+    "/OUT3": 0.3,
+    "/OUT4": 0.3,
+    "/OUT5": 0.3,
+    "/OUT6": 0.3,
+    "/OUT7": 0.3,
+    "/OUT8": 0.3,
+    "/SCK": 0.3,
+    "/SW1": 0.3,
+    "/SW2": 0.3,
+    "/SW3": 0.3,
+    "/SW4": 0.3,
+    "/SW5": 0.3,
+    "/SW6": 0.3,
+    "/SW7": 0.3,
+    "/SW8": 0.3,
+    "/VBIAS_2V5": 0.3,
+    "/VREF_2V5": 0.3,
+    "GND": 0.8,
+    "GNDA": 0.8,
+    "Net-(C1-Pad2)": 0.3,
+    "Net-(C10-Pad1)": 0.3,
+    "Net-(C11-Pad2)": 0.3,
+    "Net-(C12-Pad1)": 0.3,
+    "Net-(C13-Pad2)": 0.3,
+    "Net-(C14-Pad1)": 0.3,
+    "Net-(C15-Pad2)": 0.3,
+    "Net-(C16-Pad1)": 0.3,
+    "Net-(C2-Pad1)": 0.3,
+    "Net-(C3-Pad2)": 0.3,
+    "Net-(C4-Pad1)": 0.3,
+    "Net-(C5-Pad2)": 0.3,
+    "Net-(C6-Pad1)": 0.3,
+    "Net-(C7-Pad2)": 0.3,
+    "Net-(C8-Pad1)": 0.3,
+    "Net-(C9-Pad2)": 0.3,
+    "Net-(D1-A)": 0.3,
+    "Net-(U4B--)": 0.3
+  },
+  "vias": 22,
+  "schematic_parity": [
+    {
+      "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+      "items": [
+        {
+          "description": "Footprint NT1",
+          "pos": {
+            "x": 116.0,
+            "y": 122.0
+          },
+          "uuid": "ad27d8c3-6c97-47cb-bbf4-62de91afcc13"
+        }
+      ],
+      "severity": "warning",
+      "type": "footprint_symbol_mismatch"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "logo_layer": "F.SilkS",
+  "top_left_mm": [
+    52,
+    119
+  ],
+  "width_mm": 26,
+  "height_mm": 7.8203125,
+  "raster_pixels": [
+    512,
+    154
+  ],
+  "shapes": 1293,
+  "copper_footprints_nets_unchanged": true,
+  "geometric_drc_violations": 0,
+  "unconnected_items": 0
+}

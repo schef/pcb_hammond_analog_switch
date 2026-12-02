@@ -1,0 +1,41 @@
+{
+  "source_sha256": "a57f04e57b067bd534b5adc9fbe0682990260ebbe372103f2dd7248ed6ed5733",
+  "clearance_mm": 0.2,
+  "signal_target_mm": 0.3,
+  "power_ground_target_mm": 0.8,
+  "original_count": 341,
+  "changed_count": 242,
+  "unchanged_count": 99,
+  "width_histogram": {
+    "0.8": 46,
+    "0.25": 12,
+    "0.2": 62,
+    "0.35": 8,
+    "0.7": 2,
+    "0.3": 204,
+    "0.45": 3,
+    "0.75": 3,
+    "0.6": 1
+  },
+  "class_width_histogram": {
+    "power_ground": {
+      "0.8": 46,
+      "0.25": 5,
+      "0.2": 32,
+      "0.35": 8,
+      "0.7": 2,
+      "0.3": 1,
+      "0.45": 3,
+      "0.75": 3,
+      "0.6": 1
+    },
+    "signal": {
+      "0.3": 203,
+      "0.2": 30,
+      "0.25": 7
+    }
+  },
+  "status": "PASS",
+  "geometric_drc_violations": 0,
+  "unconnected_items": 0
+}

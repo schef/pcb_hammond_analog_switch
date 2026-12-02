@@ -1,0 +1,30 @@
+{
+  "source_sha256": "b8144771f76539556e82277b56a46b23244650d3fc1c1866a50537d884fd436a",
+  "clearance_mm": 0.2,
+  "max_width_mm": 1.0,
+  "original_count": 341,
+  "changed_count": 279,
+  "unchanged_count": 62,
+  "width_histogram": {
+    "0.95": 9,
+    "1.0": 147,
+    "0.25": 12,
+    "0.2": 62,
+    "0.35": 12,
+    "0.9": 10,
+    "0.3": 9,
+    "0.85": 11,
+    "0.65": 6,
+    "0.7": 5,
+    "0.45": 24,
+    "0.75": 16,
+    "0.8": 9,
+    "0.55": 1,
+    "0.6": 4,
+    "0.5": 3,
+    "0.4": 1
+  },
+  "status": "PASS",
+  "geometric_drc_violations": 0,
+  "unconnected_items": 0
+}

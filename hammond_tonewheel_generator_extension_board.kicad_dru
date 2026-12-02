@@ -1,0 +1,13 @@
+(version 1)
+(rule "Signal tracks fixed 0.30 mm"
+  (condition "A.NetName != '+5V' && A.NetName != 'GND' && A.NetName != 'GNDA'")
+  (constraint track_width
+    (min 0.3mm)
+    (max 0.3mm))
+  (severity error))
+(rule "Power and ground tracks fixed 0.80 mm"
+  (condition "A.NetName == '+5V' || A.NetName == 'GND' || A.NetName == 'GNDA'")
+  (constraint track_width
+    (min 0.8mm)
+    (max 0.8mm))
+  (severity error))
