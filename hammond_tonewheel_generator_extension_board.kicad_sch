@@ -5,11 +5,11 @@
 	(uuid "1083fa5f-768f-4be1-a5d1-68d4cf0071ce")
 	(paper "A2")
 	(title_block
-		(title "8-channel analog switch module - buffered bias")
-		(date "2026-12-02")
-		(rev "D")
+		(title "HAMMOND M3 KEY SWITCH")
+		(date "2026-12-03")
+		(rev "R2")
 		(comment 1 "U4 LM358: 2.5 V bias; 220k to both sides of each switch")
-		(comment 2 "Direct switch controls; /OE=GND; /SRCLR=+5V; no control RC filters")
+		(comment 2 "C30 100n + C31 10u filter VREF_2V5 to GNDA; direct controls; OE grounded")
 		(comment 3 "J3 IN: MOSI/SCK/LATCH/GND; J5 OUT: DATA_OUT/SCK/LATCH/GND")
 		(comment 4 "NT1: single GNDA/GND join at C20 negative terminal")
 	)
@@ -41596,6 +41596,2668 @@
 	
 	
 	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	(symbol
+		(lib_id "Device:C")
+		(at 412.75 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7c80f4d9-c40a-4bf8-8006-ffb685ba26ce")
+		(property "Reference" "C30"
+			(at 416.052 100.711 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100n"
+			(at 416.052 102.489 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+			(at 412.75 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 412.75 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(instances
+			(project "hammond_tonewheel_generator_extension_board"
+				(path "/1083fa5f-768f-4be1-a5d1-68d4cf0071ce"
+					(reference "C30") (unit 1)
+				)
+			)
+		)
+	)
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 400.05 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a3672116-d8b0-4609-809c-1e98c5c0eb96")
+		(property "Reference" "C31"
+			(at 403.606 100.711 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10u"
+			(at 403.606 102.489 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+			(at 400.05 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 400.05 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(instances
+			(project "hammond_tonewheel_generator_extension_board"
+				(path "/1083fa5f-768f-4be1-a5d1-68d4cf0071ce"
+					(reference "C31") (unit 1)
+				)
+			)
+		)
+	)
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	(junction (at 88.9 57.15)
+		(diameter 0)
+		(uuid "37fe086a-a8da-4ae5-a4c4-15c53cfd65dd")
+	)
+	(junction (at 88.9 77.47)
+		(diameter 0)
+		(uuid "d2874e1e-5f75-42d1-aec2-d55a152263f4")
+	)
+	(junction (at 88.9 114.3)
+		(diameter 0)
+		(uuid "63388d79-db9a-4f15-bdcf-dc1eaf1d3229")
+	)
+	(junction (at 88.9 134.62)
+		(diameter 0)
+		(uuid "b55bc0d5-4db1-4056-bfb2-9eec60b5163b")
+	)
+	(junction (at 88.9 171.45)
+		(diameter 0)
+		(uuid "4f34903a-5c1d-41f4-9ecb-4411649a7143")
+	)
+	(junction (at 88.9 191.77)
+		(diameter 0)
+		(uuid "bcad78c4-1cd3-4615-83f6-a21adc1bf934")
+	)
+	(junction (at 88.9 228.6)
+		(diameter 0)
+		(uuid "c407cc11-52b7-4795-a4e7-9619e4b91973")
+	)
+	(junction (at 88.9 248.92)
+		(diameter 0)
+		(uuid "01a2f07b-6565-45dc-a13d-dd1f0021f50b")
+	)
+	(junction (at 133.35 57.15)
+		(diameter 0)
+		(uuid "17fa54f1-1c92-4af4-a569-85c731467a90")
+	)
+	(junction (at 133.35 114.3)
+		(diameter 0)
+		(uuid "074e220a-649d-4ce8-b555-b36bd33be418")
+	)
+	(junction (at 133.35 171.45)
+		(diameter 0)
+		(uuid "036a43cc-7d38-4e8e-a29e-188be0833c3e")
+	)
+	(junction (at 133.35 228.6)
+		(diameter 0)
+		(uuid "135d60e0-6329-40d3-8d1a-cf930b6ce641")
+	)
+	(junction (at 152.4 292.1)
+		(diameter 0)
+		(uuid "80535cbf-efa0-40d5-8c53-2e363942f785")
+	)
+	(junction (at 152.4 314.96)
+		(diameter 0)
+		(uuid "00bdb2f1-bed9-47d3-b15f-27cc9d0b8efb")
+	)
+	(junction (at 177.8 314.96)
+		(diameter 0)
+		(uuid "c8474635-06ce-4a90-b5ea-83a95de35955")
+	)
+	(junction (at 200.66 314.96)
+		(diameter 0)
+		(uuid "067672ff-bc67-4efd-b1b7-d1e502fba5ba")
+	)
+	(junction (at 234.95 285.75)
+		(diameter 0)
+		(uuid "34b7fe6e-01b6-4559-85d8-b83d1bccaa03")
+	)
+	(junction (at 234.95 323.85)
+		(diameter 0)
+		(uuid "aebb459d-0163-42c3-9828-1efa17ff58f6")
+	)
+	(junction (at 266.7 57.15)
+		(diameter 0)
+		(uuid "b7934831-47b5-4326-a80d-e2301901e259")
+	)
+	(junction (at 266.7 77.47)
+		(diameter 0)
+		(uuid "b71c3afc-e249-4463-bcf3-ec96c6201baf")
+	)
+	(junction (at 266.7 114.3)
+		(diameter 0)
+		(uuid "946f04c5-6f93-42fd-a532-626c3665bf0d")
+	)
+	(junction (at 266.7 134.62)
+		(diameter 0)
+		(uuid "7f0b5345-dc32-40a2-a261-88079ef102b4")
+	)
+	(junction (at 266.7 171.45)
+		(diameter 0)
+		(uuid "f754255e-dc01-4f3e-a3e2-777eca0441d8")
+	)
+	(junction (at 266.7 191.77)
+		(diameter 0)
+		(uuid "bedf5d08-dd47-43a0-b04a-d6bfeecbe741")
+	)
+	(junction (at 266.7 228.6)
+		(diameter 0)
+		(uuid "132c39e3-bf4c-4bc8-984c-2e4924f4e3d9")
+	)
+	(junction (at 266.7 248.92)
+		(diameter 0)
+		(uuid "7c7170a2-98d2-426b-a021-a7e51480d101")
+	)
+	(junction (at 292.1 285.75)
+		(diameter 0)
+		(uuid "500086f7-d671-4ede-9f37-03ad0a65e984")
+	)
+	(junction (at 292.1 323.85)
+		(diameter 0)
+		(uuid "a4b7e567-b22e-4c41-a101-f506715d3659")
+	)
+	(junction (at 311.15 57.15)
+		(diameter 0)
+		(uuid "6cc206aa-0233-4f4a-b77f-57c879214d78")
+	)
+	(junction (at 311.15 114.3)
+		(diameter 0)
+		(uuid "dfc76cf6-8e00-48fe-82ed-9a20550443fd")
+	)
+	(junction (at 311.15 171.45)
+		(diameter 0)
+		(uuid "e914ca14-50b9-4e45-a78a-1390bc70a500")
+	)
+	(junction (at 311.15 228.6)
+		(diameter 0)
+		(uuid "e67033fd-2ef6-4b17-84af-c0fc814fd167")
+	)
+	(junction (at 412.75 88.9)
+		(diameter 0)
+		(uuid "1377a384-98ec-4bc7-971f-c9b8c65f090b")
+	)
+	(junction (at 412.75 114.3)
+		(diameter 0)
+		(uuid "a1252e5a-5a8e-4268-8bc4-7dec4cc52d3d")
+	)
+	(junction (at 431.8 88.9)
+		(diameter 0)
+		(uuid "52a1a897-85c7-4408-9087-2b5f05c53971")
+	)
+	(junction (at 431.8 114.3)
+		(diameter 0)
+		(uuid "74aec99a-4e7d-41bc-9710-69e8f91b4e72")
+	)
+	(junction (at 473.71 177.8)
+		(diameter 0)
+		(uuid "eaa26b44-6210-43f8-9d4c-ee56a9b97220")
+	)
+	(junction (at 473.71 215.9)
+		(diameter 0)
+		(uuid "2af7e91b-7f58-4875-a442-71d8dc9953ce")
+	)
+	(junction (at 495.3 91.44)
+		(diameter 0)
+		(uuid "952d3cc1-0686-4976-84a8-cf462914824d")
+	)
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	(wire
 		(pts (xy 88.9 134.62) (xy 133.35 134.62))
 		(stroke (width 0) (type solid))
@@ -42590,6 +45252,46 @@
 		(pts (xy 50.8 302.26) (xy 85.09 302.26))
 		(stroke (width 0) (type solid))
 		(uuid "ab483f12-0fe1-42f7-bb61-6dd92d741882")
+	)
+	(wire
+		(pts (xy 400.05 88.9) (xy 412.75 88.9))
+		(stroke (width 0) (type solid))
+		(uuid "a082797f-109b-428e-b008-16a5d942fa14")
+	)
+	(wire
+		(pts (xy 412.75 88.9) (xy 431.8 88.9))
+		(stroke (width 0) (type solid))
+		(uuid "d0da6583-0370-4e90-ada8-cb534fc558b4")
+	)
+	(wire
+		(pts (xy 400.05 88.9) (xy 400.05 97.79))
+		(stroke (width 0) (type solid))
+		(uuid "737392dc-70a6-4e10-ac8c-a359281fc10f")
+	)
+	(wire
+		(pts (xy 412.75 88.9) (xy 412.75 97.79))
+		(stroke (width 0) (type solid))
+		(uuid "cb1dc5d9-654d-4cd6-92c4-3539d04adaea")
+	)
+	(wire
+		(pts (xy 400.05 105.41) (xy 400.05 114.3))
+		(stroke (width 0) (type solid))
+		(uuid "c9ee5f55-e8a8-4a53-82e7-1855ac70663d")
+	)
+	(wire
+		(pts (xy 412.75 105.41) (xy 412.75 114.3))
+		(stroke (width 0) (type solid))
+		(uuid "09f3fde4-b4df-4bf9-acc1-4171a3f32882")
+	)
+	(wire
+		(pts (xy 400.05 114.3) (xy 412.75 114.3))
+		(stroke (width 0) (type solid))
+		(uuid "60fb569f-dcb7-4452-841a-d18702ef0532")
+	)
+	(wire
+		(pts (xy 412.75 114.3) (xy 431.8 114.3))
+		(stroke (width 0) (type solid))
+		(uuid "c36ed6d1-0501-4f74-882f-f8c0cd4f82f1")
 	)
 	(sheet_instances
 		(path "/"

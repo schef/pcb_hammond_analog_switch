@@ -2,17 +2,17 @@
 	(version "E")
 	(design
 		(source "/tera/projects/kicad/boki/hammond_tonewheel_generator_extension_board/hammond_tonewheel_generator_extension_board.kicad_sch")
-		(date "2026-12-02T17:48:21")
+		(date "2026-12-03T09:09:14")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
 			(name "/")
 			(tstamps "/")
 			(title_block
-				(title "8-channel analog switch module - buffered bias")
+				(title "HAMMOND M3 KEY SWITCH")
 				(company)
-				(rev "D")
-				(date "2026-12-02")
+				(rev "R2")
+				(date "2026-12-03")
 				(source "hammond_tonewheel_generator_extension_board.kicad_sch")
 				(comment
 					(number "1")
@@ -20,7 +20,7 @@
 				)
 				(comment
 					(number "2")
-					(value "Direct switch controls; /OE=GND; /SRCLR=+5V; no control RC filters")
+					(value "C30 100n + C31 10u filter VREF_2V5 to GNDA; direct controls; OE grounded")
 				)
 				(comment
 					(number "3")
@@ -1174,6 +1174,114 @@
 				(tstamps "/")
 			)
 			(tstamps "9c73ca7b-e3fc-4571-acd6-d2ad28904efb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C30")
+			(value "100n")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(datasheet "~")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet") "~")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "hammond_tonewheel_generator_extension_board")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hammond_tonewheel_generator_extension_board.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7c80f4d9-c40a-4bf8-8006-ffb685ba26ce")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C31")
+			(value "10u")
+			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+			(datasheet "~")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+				(field
+					(name "Datasheet") "~")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "hammond_tonewheel_generator_extension_board")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hammond_tonewheel_generator_extension_board.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a3672116-d8b0-4609-809c-1e98c5c0eb96")
 			(units
 				(unit
 					(name "A")
@@ -2685,8 +2793,8 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f3f85861-6230-454b-98c7-7c56ac34a3bd" "f536248a-e24d-45ac-8803-70523c35d059"
-				"3a7ff34d-08cd-4d28-83ce-cac505df903d" "5a483013-0a5a-45c7-a4ed-e2fbe9968661"
+			(tstamps "f536248a-e24d-45ac-8803-70523c35d059" "5a483013-0a5a-45c7-a4ed-e2fbe9968661"
+				"3a7ff34d-08cd-4d28-83ce-cac505df903d" "f3f85861-6230-454b-98c7-7c56ac34a3bd"
 				"2c638392-520b-4999-95b5-1b05afb9d492"
 			)
 			(units
@@ -2798,8 +2906,8 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "5d175fa8-b124-4621-bc75-bc06dd91d602" "a9a5557c-16d7-481a-9769-4654726839bf"
-				"1a1dfa31-1512-4f67-9935-5aa18f5e5940" "c94c5ddf-d34f-4de6-b68b-00ad99d84ecc"
+			(tstamps "c94c5ddf-d34f-4de6-b68b-00ad99d84ecc" "a9a5557c-16d7-481a-9769-4654726839bf"
+				"1a1dfa31-1512-4f67-9935-5aa18f5e5940" "5d175fa8-b124-4621-bc75-bc06dd91d602"
 				"0a9ffc5c-1c66-4976-baa6-56573480f91e"
 			)
 			(units
@@ -3007,7 +3115,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "dd2e4a5e-78b4-4fd2-829f-7aff6a89bc3d" "651f579d-dab1-4445-b360-e2074324a492"
+			(tstamps "651f579d-dab1-4445-b360-e2074324a492" "dd2e4a5e-78b4-4fd2-829f-7aff6a89bc3d"
 				"5b1014dd-b035-4103-8174-44bcbad538ac"
 			)
 			(units
@@ -4318,6 +4426,16 @@
 			(name "/VREF_2V5")
 			(class "Default")
 			(node
+				(ref "C30")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C31")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "R27")
 				(pin "2")
 				(pintype "passive")
@@ -4425,6 +4543,16 @@
 			(class "Default")
 			(node
 				(ref "C29")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C30")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C31")
 				(pin "2")
 				(pintype "passive")
 			)

@@ -1,0 +1,26 @@
+{
+  "revision": "R2",
+  "date": "2026-12-03",
+  "status": "PASS",
+  "unchanged_existing_pin_membership": 164,
+  "matched_electrical_pads": 168,
+  "original_tracks_and_vias_preserved": true,
+  "existing_component_positions_preserved": true,
+  "added_copper_items": 16,
+  "track_width_histogram_mm": {
+    "0.8": 117,
+    "0.3": 360
+  },
+  "neckdowns": 0,
+  "vias": 22,
+  "new_parts": {
+    "C30": "100n; pin1 VREF_2V5, pin2 GNDA",
+    "C31": "10u; pin1 + VREF_2V5, pin2 - GNDA"
+  },
+  "source_sha256": {
+    "hammond_tonewheel_generator_extension_board.kicad_sch": "b2cd784348b2e8061530d0183e8bd7f94f554cd7648e6538b30ee39354ca3d11",
+    "hammond_tonewheel_generator_extension_board.kicad_pcb": "894b1fea41f736a626fbbdf13d3f85a76558fd69cb5feb1d0dea2261462d4b61",
+    "hammond_tonewheel_generator_extension_board.kicad_pro": "3f698204f0434dc042b4adfd4e30418127e4957f06a191bc5ae0bfaedddce9cd",
+    "hammond_tonewheel_generator_extension_board.kicad_dru": "652dba9ade35fe8d03b7a74376c94c5576cbd112b9f5d29e12c568cbc306806d"
+  }
+}

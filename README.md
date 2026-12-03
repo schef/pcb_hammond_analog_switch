@@ -1,4 +1,4 @@
-# Hammond M3 Key Switch — R1
+# Hammond M3 Key Switch — R2
 
 **8-CHANNEL AUDIO ANALOG SWITCH PROTOTYPE**
 
@@ -8,7 +8,7 @@ function has **nine channels**; this board deliberately implements **only eight*
 to test the approach. It is not a complete keyboard controller or a confirmed
 drop-in mechanical replacement for the original key/contact assembly.
 
-The PCB is marked **REV R1 | 2026-12-02** and carries the supplied
+The PCB is marked **REV R2 | 2026-12-03** and carries the supplied
 **zvanstefan & boki** logo.
 
 > **Handover status:** the board is fully routed and geometrically checked, but
@@ -17,7 +17,27 @@ The PCB is marked **REV R1 | 2026-12-02** and carries the supplied
 > still require engineering review and testing. One known schematic/PCB BOM
 > metadata warning remains for the ground net-tie NT1.
 
-![Current R1 PCB](output/pcb-R1.png)
+![Current R2 PCB](output/pcb-R2.png)
+
+### R2 update — 2026-12-03
+
+- Added **C30 = 100 nF** and **C31 = 10 µF** in parallel with R28,
+  from **VREF_2V5 to GNDA**, before the LM358 buffer. C31 positive goes to
+  VREF_2V5; negative goes to GNDA. These are not capacitors on VBIAS_2V5.
+- The 10 kΩ/10 kΩ divider has 5 kΩ Thevenin resistance: approximately 50 ms
+  filter time constant and 3.2 Hz cutoff. This does not guarantee click-free
+  startup or defined initial 74HCT595 outputs.
+- Existing component positions and all original copper tracks/vias preserved;
+  added 16 constant-width tracks, with no additional vias or copper pours.
+- Native ERC: zero violations. PCB DRC: zero geometric violations and zero
+  unconnected items. The existing NT1 BOM-exclusion parity warning remains.
+- All **168 electrical pads** verified against the schematic; original 164
+  pin-to-net assignments unchanged. Tracks: **360 × 0.30 mm**, **117 × 0.80 mm**.
+- Experimental assembly quotation BOM/CPL/RFQ files were removed at the owner's
+  request. Current manufacturing scope is **bare-PCB fabrication only**.
+- Latest fabrication package and notes:
+  [`output/manufacturing/R2-20261203-01/`](output/manufacturing/R2-20261203-01/).
+  The R1 package is historical; replace any previous JLCPCB R1 upload with R2.
 
 ## 1. Start here
 
@@ -37,15 +57,16 @@ rule files to remain associated.
 | --- | --- |
 | `hammond_tonewheel_generator_extension_board.kicad_pro` | Project settings |
 | `hammond_tonewheel_generator_extension_board.kicad_sch` | Current circuit schematic |
-| `hammond_tonewheel_generator_extension_board.kicad_pcb` | Current routed R1 PCB, including logo and markings |
+| `hammond_tonewheel_generator_extension_board.kicad_pcb` | Current routed R2 PCB, including logo and markings |
 | `hammond_tonewheel_generator_extension_board.kicad_dru` | Mandatory constant-width routing constraints |
-| [Schematic PDF](output/schematic-revD.pdf) | Current circuit topology, exported before the final PCB marking changes |
-| [Schematic XML netlist](output/schematic-revD.net.xml) | Pin-to-net reference used for verification |
-| [R1 PCB preview](output/pcb-R1.png) | Latest named full-board preview |
-| [R1 title detail](output/pcb-R1-title.png) | Name, description, revision and date |
-| [Constant-width verification](output/constant-width-verification.json) | Exact widths and schematic pad mapping |
-| [Independent DRC report](output/drc-constant-width-independent.json) | Saved-board check including schematic parity, before silkscreen-only additions |
-| [Latest working DRC report](output/drc_report.json) | Check after the final silkscreen changes; regenerated during work |
+| [Schematic PDF](output/schematic-R2.pdf) | Current R2 circuit with reference filtering |
+| [Schematic XML netlist](output/schematic-R2.net.xml) | R2 pin-to-net reference |
+| [R2 PCB preview](output/pcb-R2.png) | Latest full-board preview |
+| [R2 bias detail](output/schematic-R2-bias.png) | C30/C31 filter wiring and polarity |
+| [R2 verification](output/manufacturing/R2-20261203-01/checks/connectivity-widths.json) | Current exact widths, pad mapping and preservation checks |
+| [R1 constant-width verification](output/constant-width-verification.json) | Historical R1 widths and schematic pad mapping |
+| [R2 independent DRC report](output/manufacturing/R2-20261203-01/checks/drc.json) | Current saved-board check including schematic parity |
+| [Latest working DRC report](output/drc_report.json) | R2 geometry/connectivity check; regenerated during work |
 | [Routing history](output/routing-notes.md) | Detailed notes about the successive layout and width trials |
 | `assets/zvanstefan-boki-original.jpg` | Original supplied logo |
 | `assets/zvanstefan-boki-silkscreen.png` | Thresholded/cropped source used for PCB silkscreen import |
@@ -53,9 +74,9 @@ rule files to remain associated.
 **The native KiCad files are the source of truth.** `output/` also contains
 historical PDFs, netlists, previews and reports. Files named `revB`, `revC`,
 `pcb-routed`, `pcb-compact`, `pcb-wide`, and `pcb-balanced` describe earlier
-stages, not necessarily the current board. The schematic's internal **D** and
-the layout-development **E** labels predate the final physical **R1** marking;
-they do not mean the circuit now has different connectivity.
+stages, not the current board. Historical schematic **D**, layout-development
+**E**, and physical **R1** outputs predate **R2**. In particular, those older
+schematics and fabrication files do not contain C30/C31 reference filtering.
 
 ## 2. Circuit architecture
 
@@ -88,6 +109,8 @@ bandwidth, distortion level or maximum input amplitude from the clean ERC/DRC.
 **U4, LM358**, generates a nominal half-supply bias:
 
 - **R27/R28 = 10 kΩ / 10 kΩ:** divide +5 V to nominal 2.5 V (`VREF_2V5`).
+- **C30 = 100 nF, C31 = 10 µF:** filter `VREF_2V5` to GNDA, in parallel
+  with R28. C31 positive is on the reference, not ground.
 - **U4A:** unity-gain buffer; its output is `VBIAS_2V5`.
 - `VBIAS_2V5` feeds all sixteen 220 kΩ bias resistors.
 - **U4B:** configured as an unloaded voltage follower on `VREF_2V5`, rather than
@@ -225,11 +248,11 @@ SPI clock, cable length or number of chained modules yet.
 | Copper-to-edge project minimum | 0.50 mm |
 | Signal vias | 0.60 mm diameter / 0.30 mm drill |
 | Power/ground vias | 0.80 mm diameter / 0.40 mm drill |
-| Final routed copper | 461 track segments, 22 through vias |
+| Final routed copper | 477 track segments, 22 through vias |
 
-There are **51 electrical schematic references including NT1**, plus four
-mechanical mounting-hole footprints: 55 footprints and 164 electrical pads.
-The actual circuit has four ICs, 19 resistors, 21 capacitors, five headers and one
+There are **53 electrical schematic references including NT1**, plus four
+mechanical mounting-hole footprints: 57 footprints and 168 electrical pads.
+The actual circuit has four ICs, 19 resistors, 23 capacitors, five headers and one
 LED; NT1 is fabricated copper rather than a fitted component.
 
 These are generic KiCad library footprints, **not an approved purchasing BOM**.
@@ -274,6 +297,8 @@ with the custom rules, then verify every net's assignment.
    without changing copper. The logo is composed of 1,293 filled graphic
    rectangles, not a fitted footprint; take care when selecting/deleting it.
 10. Replaced the development title with the final R1 name, description and date.
+11. Added C30/C31 reference filtering and updated schematic/PCB markings to R2
+    on 2026-12-03, without changing old connectivity, placement or copper.
 
 Relevant Git checkpoints:
 
@@ -383,10 +408,10 @@ Recorded checks for the current topology/routing:
 - Native schematic ERC: **0 violations**.
 - Native PCB geometric DRC: **0 violations**.
 - Unconnected PCB items: **0**.
-- **164 electrical pads** matched the schematic's exported pin-to-net mapping.
+- **168 electrical pads** matched the schematic's exported pin-to-net mapping.
 - All component pads verified through-hole; four 3.2 mm mounting holes retained.
-- Every track checked for the exact required width: **351 × 0.30 mm signal
-  segments and 110 × 0.80 mm power/ground segments**, with no neckdowns.
+- Every track checked for the exact required width: **360 × 0.30 mm signal
+  segments and 117 × 0.80 mm power/ground segments**, with no neckdowns.
 - Subsequent logo and marking changes were silkscreen-only and rechecked.
 
 ### Known warning: NT1 BOM exclusion
@@ -449,8 +474,9 @@ every relevant edit. Preserve the constraints file alongside the board.
 4. Select the fabricator/stackup, confirm its drill, annular-ring, mask and
    silkscreen limits, and check the small details of the rasterized logo.
 5. Perform a final schematic/PCB/netlist review before generating manufacturing
-   outputs. **No production Gerber/drill package has been generated as part of
-   this handover.**
+   outputs. The **R2 Gerber/drill export** is in
+   `output/manufacturing/R2-20261203-01/`; review its release notes and the
+   fabricator's order preview before approval. Export is not bench validation.
 6. Bring up with a current-limited 5 V supply: check supply polarity, grounds,
    nominal VREF/VBIAS, initial register programming, and one channel at a time.
 7. Test all eight channels and a two-board daisy-chain, including startup/reset,
@@ -458,7 +484,7 @@ every relevant edit. Preserve the constraints file alongside the board.
 8. Decide whether control filtering or controlled output enable is needed from
    measurements. These parts were removed deliberately, not forgotten.
 9. Design the **ninth channel** only after validating the eight-channel prototype.
-   It needs additional switch/control capacity; it is not present on R1.
+   It needs additional switch/control capacity; it is not present on R2.
 
 ## 9. Repository practice
 

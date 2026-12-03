@@ -1,5 +1,19 @@
 # PCB routing notes
 
+## CURRENT: R2 bias reference filter, 2026-12-03
+
+- Added C30 100 nF and C31 10 µF from VREF_2V5 to GNDA, ahead of the LM358.
+- C31 positive pad is VREF_2V5. No capacitor added to VBIAS_2V5.
+- New positions: C30 (108, 110.5) mm / 90 degrees; C31 (122, 117) mm / 0 degrees.
+- Added 16 tracks through MCP using reviewed native route previews. Existing
+  tracks, vias and component positions remain unchanged.
+- Final: 477 tracks (360 x 0.30 mm, 117 x 0.80 mm), 22 vias, no neckdowns.
+- Native ERC: 0. Geometric DRC: 0. Unconnected items: 0. Existing NT1
+  BOM-exclusion parity warning remains. 168 electrical pads match schematic.
+- Physical revision/date: REV R2 | 2026-12-03. Current preview `pcb-R2.png`;
+  fabrication package `manufacturing/R2-20261203-01/`.
+- The older sections below describe R1 history, even where marked CURRENT.
+
 ## Silkscreen logo added, 2026-12-02
 
 - User-supplied zvanstefan & boki logo placed in the marked lower-left region.
